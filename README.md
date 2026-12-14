@@ -8,10 +8,10 @@ I'm working toward cloud security and GRC (governance, risk and compliance). Thi
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| AWS security lab | I set up an AWS account, broke it on purpose (public S3 bucket, open SSH, a user with no MFA, logging turned off), then caught and fixed each problem using CloudTrail, GuardDuty, Security Hub and Prowler. | In progress |
-| CIS compliance report | Took the Prowler results from my lab and turned them into a short report against the CIS AWS Foundations Benchmark. The goal was something a manager could read in five minutes. | Coming soon |
+| AWS security lab | Setting up an AWS account, breaking it on purpose (public S3 bucket, open SSH, a user with no MFA, logging turned off), then catching and fixing each problem with CloudTrail, GuardDuty, Security Hub and Prowler. | In progress |
+| CIS compliance report | Turning the Prowler results from my lab into a short report against the CIS AWS Foundations Benchmark, something a manager can read in five minutes. | Coming soon |
 | Risk assessment for hdwebco.com | A NIST CSF 2.0 risk assessment and risk register for my own web business. | Coming soon |
-| Small business security policies | Acceptable use, passwords and MFA, and incident response. Each one is mapped to CIS Controls v8.1. | Coming soon |
+| Small business security policies | Acceptable use, passwords and MFA, and incident response, each mapped to CIS Controls v8.1. | Coming soon |
 
 ## A little background
 
